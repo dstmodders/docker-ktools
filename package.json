@@ -15,7 +15,7 @@
   "devDependencies": {
     "hadolint": "^0.4.2",
     "npm-run-all2": "^9.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-sh": "^0.20.2",
     "shellcheck": "^4.1.0",
     "sort-package-json": "^4.1.0"
