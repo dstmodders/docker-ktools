@@ -83,7 +83,7 @@ jobs:
         with:
           node-version: 26.13.1
       - name: Send Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ github.event_name != 'pull_request' }}
         id: slack
         with:
@@ -174,7 +174,7 @@ jobs:
           fi
           exit "$exit_code"
       - name: Update Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ github.event_name != 'pull_request' && always() }}
         with:
           fields: |
@@ -195,7 +195,7 @@ jobs:
       slack-timestamp: ${{ steps.slack.outputs.slack-timestamp }}
     steps:
       - name: Send Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         id: slack
         with:
           text: GitHub Actions <${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}|${{ github.workflow }} / build> job in {GITHUB_REF} by {GITHUB_ACTOR}
@@ -264,7 +264,7 @@ jobs:
           path: ci-${{ matrix.image.family }}-alpine.tar
           retention-days: 1
       - name: Update Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ always() && needs.build-notify.outputs.slack-timestamp != '' }}
         continue-on-error: true
         with:
@@ -318,7 +318,7 @@ jobs:
             echo 'EOF'
           } >> "$GITHUB_OUTPUT"
       - name: Finalize Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         with:
           text: GitHub Actions <${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}|${{ github.workflow }} / build> job in {GITHUB_REF} by {GITHUB_ACTOR}
           color: ${{ needs.build.result == 'success' && '#24a943' || needs.build.result == 'cancelled' && '#1f242b' || '#cc1f2d' }}
@@ -348,7 +348,7 @@ jobs:
       - name: Load official image
         run: docker load -i ci-official-alpine.tar
       - name: Send Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ github.event_name != 'pull_request' }}
         id: slack
         with:
@@ -400,7 +400,7 @@ jobs:
           path: ./tests-official-results
           retention-days: 7
       - name: Update Slack notification
-        uses: codedsolar/slack-action@7747edbf087b4facb2726870a34a1f174314b5ae # v1.5.0
+        uses: codedsolar/slack-action@53f56aa15b82a737f7899f7300711c0a975f7c1d # v1.5.1
         if: ${{ github.event_name != 'pull_request' && always() }}
         with:
           fields: |
