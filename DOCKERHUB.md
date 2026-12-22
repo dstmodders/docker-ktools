@@ -4,18 +4,18 @@ releases]. See [fork releases] to learn more.
 
 ## Supported tags and respective `Dockerfile` links
 
-- [`4.5.1-imagemagick-7.1.2-36-alpine`, `4.5.1-alpine`, `4.5.1`, `alpine`, `latest`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/alpine/Dockerfile)
-- [`4.5.1-imagemagick-7.1.2-36-debian`, `4.5.1-debian`, `debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/debian/Dockerfile)
-- [`4.5.0-imagemagick-7.1.2-36-alpine`, `4.5.0-alpine`, `4.5.0`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/alpine/Dockerfile)
-- [`4.5.0-imagemagick-7.1.2-36-debian`, `4.5.0-debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/debian/Dockerfile)
-- [`4.4.1-imagemagick-6.9.13-61-alpine`, `4.4.1-alpine`, `4.4.1`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/alpine/Dockerfile)
-- [`4.4.1-imagemagick-6.9.13-61-debian`, `4.4.1-debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/latest/debian/Dockerfile)
-- [`official-4.4.0-imagemagick-6.9.13-61-alpine`, `official-4.4.0-alpine`, `official-4.4.0`, `official-alpine`, `official-latest`, `official`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/alpine/Dockerfile)
-- [`official-4.4.0-imagemagick-6.9.13-61-debian`, `official-4.4.0-debian`, `official-debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/debian/Dockerfile)
-- [`official-4.3.1-imagemagick-6.9.13-61-alpine`, `official-4.3.1-alpine`, `official-4.3.1`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/alpine/Dockerfile)
-- [`official-4.3.1-imagemagick-6.9.13-61-debian`, `official-4.3.1-debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/debian/Dockerfile)
-- [`official-4.3.0-imagemagick-6.9.13-61-alpine`, `official-4.3.0-alpine`, `official-4.3.0`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/alpine/Dockerfile)
-- [`official-4.3.0-imagemagick-6.9.13-61-debian`, `official-4.3.0-debian`](https://github.com/dstmodders/docker-ktools/blob/648e021fd552807344f9ec07966ef59ce4dd17d7/official/debian/Dockerfile)
+- [`4.5.1-imagemagick-7.1.2-37-alpine`, `4.5.1-alpine`, `4.5.1`, `alpine`, `latest`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/alpine/Dockerfile)
+- [`4.5.1-imagemagick-7.1.2-37-debian`, `4.5.1-debian`, `debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/debian/Dockerfile)
+- [`4.5.0-imagemagick-7.1.2-37-alpine`, `4.5.0-alpine`, `4.5.0`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/alpine/Dockerfile)
+- [`4.5.0-imagemagick-7.1.2-37-debian`, `4.5.0-debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/debian/Dockerfile)
+- [`4.4.1-imagemagick-6.9.13-62-alpine`, `4.4.1-alpine`, `4.4.1`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/alpine/Dockerfile)
+- [`4.4.1-imagemagick-6.9.13-62-debian`, `4.4.1-debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/latest/debian/Dockerfile)
+- [`official-4.4.0-imagemagick-6.9.13-62-alpine`, `official-4.4.0-alpine`, `official-4.4.0`, `official-alpine`, `official-latest`, `official`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/alpine/Dockerfile)
+- [`official-4.4.0-imagemagick-6.9.13-62-debian`, `official-4.4.0-debian`, `official-debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/debian/Dockerfile)
+- [`official-4.3.1-imagemagick-6.9.13-62-alpine`, `official-4.3.1-alpine`, `official-4.3.1`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/alpine/Dockerfile)
+- [`official-4.3.1-imagemagick-6.9.13-62-debian`, `official-4.3.1-debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/debian/Dockerfile)
+- [`official-4.3.0-imagemagick-6.9.13-62-alpine`, `official-4.3.0-alpine`, `official-4.3.0`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/alpine/Dockerfile)
+- [`official-4.3.0-imagemagick-6.9.13-62-debian`, `official-4.3.0-debian`](https://github.com/dstmodders/docker-ktools/blob/48b07e30fd895d1c75cdbc3c39a5f36b06f109de/official/debian/Dockerfile)
 
 ## Overview
 
