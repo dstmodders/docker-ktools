@@ -18,7 +18,7 @@
     "prettier": "^3.10.3",
     "prettier-plugin-sh": "^0.20.2",
     "shellcheck": "^4.1.0",
-    "sort-package-json": "^4.1.0"
+    "sort-package-json": "^4.2.1"
   },
   "packageManager": "pnpm@12.30.1"
 }
